@@ -25,6 +25,7 @@ a{color:#0071E3}a:hover{color:#0058B0}
 :focus-visible{outline:3px solid #0071E3;outline-offset:2px;border-radius:6px}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 @media (max-width: 640px){h1{font-size:44px !important} h2{font-size:34px !important} header nav[aria-label="Secciones"]{display:none !important}}
+@media (max-width: 640px){.solo-ancho{display:none !important} header > div{padding:0 16px !important}} @media (min-width: 641px){.solo-estrecho{display:none !important}}
 </style>
 </head>
 <body>
@@ -44,7 +45,10 @@ a{color:#0071E3}a:hover{color:#0058B0}
         <a href="#precio" style="color: #1D1D1F; text-decoration: none; min-height: 44px; display: flex; align-items: center">Precio</a>
         <a href="#preguntas" style="color: #1D1D1F; text-decoration: none; min-height: 44px; display: flex; align-items: center">Preguntas</a>
       </nav>
-      <a href="#alta" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; background: #0071E3; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px">Dar de alta mi despacho</a>
+      <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0">
+        <a href="https://home.fincly.app/entrar" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #D1D1D6; color: #1D1D1F; text-decoration: none; font-weight: 600; font-size: 15px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="solo-ancho">Acceso clientes</span><span class="solo-estrecho">Entrar</span></a>
+        <a href="#alta" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #0071E3; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px"><span class="solo-ancho">Dar de alta mi despacho</span><span class="solo-estrecho">Darme de alta</span></a>
+      </div>
     </div>
   </header>
 
@@ -61,6 +65,7 @@ a{color:#0071E3}a:hover{color:#0058B0}
         <a href="#alta" id="hero-cta" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 14px; background: #0071E3; color: #FFFFFF; text-decoration: none; font-weight: 700">Empezar el alta</a>
       </div>
       <p style="margin: 0; font-size: 14px; color: #6E6E73">Programa piloto abierto para despachos en España</p>
+      <p style="margin: -16px 0 0; font-size: 14px; color: #6E6E73">¿Tu despacho ya tiene cuenta? <a href="https://home.fincly.app/entrar" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Entra en Fincly</a></p>
     </div>
 
     <div aria-label="Balcón de un edificio de Barcelona con avisos de vecinos y el móvil de Fincly" role="img" style="flex: 1 1 460px; min-width: 0; position: relative; height: 600px; max-width: 600px">
@@ -1224,7 +1229,7 @@ a{color:#0071E3}a:hover{color:#0058B0}
 
   <footer style="max-width: 1180px; margin: 0 auto; padding: 32px 24px 48px; display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; font-size: 14px; color: #6E6E73">
     <span>Fincly · Barcelona</span>
-    <nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a href="privacidad.html" style="color: #424245">Privacidad</a><a href="aviso-legal.html" style="color: #424245">Aviso legal</a><a href="mailto:hola@fincly.app" style="color: #424245">hola@fincly.app</a></nav>
+    <nav aria-label="Legal" style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a href="privacidad.html" style="color: #424245">Privacidad</a><a href="aviso-legal.html" style="color: #424245">Aviso legal</a><a href="https://home.fincly.app/entrar" style="color: #424245">Acceso clientes</a><a href="mailto:hola@fincly.app" style="color: #424245">hola@fincly.app</a></nav>
   </footer>
 </div>
 <script>
